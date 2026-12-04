@@ -1,0 +1,39 @@
+Authentication-Results: mx.google.com; dkim=none; spf=softfail (google.com:
+ domain of transitioning security@paypa1.test does not designate 203.0.113.45
+ as permitted sender) smtp.mailfrom=security@paypa1.test; dmarc=fail (p=NONE
+ sp=NONE dis=NONE) header.from=paypa1.test
+From: "PayPal Service" <security@paypa1.test>
+Reply-To: paypal.resolution.team@gmail.com
+To: you@example.com
+Subject: Your account has been limited - action required
+Date: Mon, 30 Nov 2026 09:14:00 +0000
+Message-ID: <sample-1@paypa1.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7840462807909695399=="
+
+--===============7840462807909695399==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+We noticed unusual activity. Confirm your details within 24 hours: http://198=
+.51.100.7/paypal/login.php?session=3D8812
+
+--===============7840462807909695399==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We noticed unusual activity on your account and have limited what you can =
+do.</p>
+<p>Please confirm your details within 24 hours:
+<a href=3D"http://198.51.100.7/paypal/login.php?session=3D8812">https://www.p=
+aypal.com/signin</a></p>
+<p>Or use our secure page: <a href=3D"https://paypal.com.account-review.test/=
+verify">Resolution Center</a></p>
+<p>PayPal Security Team</p>
+</body></html>
+
+--===============7840462807909695399==--

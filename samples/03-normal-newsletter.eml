@@ -1,0 +1,32 @@
+Authentication-Results: mx.google.com; dkim=pass header.i=@example.com;
+ spf=pass (google.com: domain of news@example.com designates 192.0.2.20 as
+ permitted sender) smtp.mailfrom=news@example.com; dmarc=pass (p=REJECT
+ sp=REJECT dis=NONE) header.from=example.com
+From: Example Weekly <news@example.com>
+To: you@example.com
+Subject: This week: five things we shipped
+Date: Mon, 30 Nov 2026 09:14:00 +0000
+Message-ID: <sample-3@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1327557879826380223=="
+
+--===============1327557879826380223==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Read the full post at https://example.com/blog/five-things
+
+--===============1327557879826380223==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Here's what we shipped this week.</p>
+<p><a href=3D"https://example.com/blog/five-things">Read the full post on exa=
+mple.com</a></p>
+<p><a href=3D"https://www.example.com/settings/email">Unsubscribe</a></p>
+</body></html>
+
+--===============1327557879826380223==--
