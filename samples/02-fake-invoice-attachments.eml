@@ -1,0 +1,53 @@
+Authentication-Results: mx.google.com; dkim=pass
+ header.i=@vendor-billing.test; spf=pass (google.com: domain of
+ accounts@vendor-billing.test designates 192.0.2.10 as permitted sender)
+ smtp.mailfrom=accounts@vendor-billing.test; dmarc=pass (p=NONE sp=NONE
+ dis=NONE) header.from=vendor-billing.test
+From: Accounts Payable <accounts@vendor-billing.test>
+To: you@example.com
+Subject: Overdue invoice INV-4471
+Date: Mon, 30 Nov 2026 09:14:00 +0000
+Message-ID: <sample-2@vendor-billing.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2935762344425706940=="
+
+--===============2935762344425706940==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Please find the overdue invoice attached. The archive password is 4471.
+
+Regards,
+Accounts
+
+--===============2935762344425706940==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-4471.pdf"
+MIME-Version: 1.0
+
+TVoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAFRoaXMgaXMgYSBoYXJtbGVzcyBkZW1vIGZpbGUgZm9yIHRoZSBwaGlzaGluZyBzY2Fu
+bmVyLg==
+
+--===============2935762344425706940==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-4471.zip"
+MIME-Version: 1.0
+
+UEsDBBQAAQAAAAAAIQC67Nn1FQAAABUAAAAUAAAASU5WLTQ0NzEtZGV0YWlscy50eHRoYXJtbGVz
+cyBkZW1vIGNvbnRlbnRQSwECFAMUAAEAAAAAACEAuuzZ9RUAAAAVAAAAFAAAAAAAAAAAAAAAgAEA
+AAAASU5WLTQ0NzEtZGV0YWlscy50eHRQSwUGAAAAAAEAAQBCAAAARwAAAAAA
+
+--===============2935762344425706940==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Remittance_Advice.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+U2lnbiBpbiB0byB2aWV3PC9ib2R5PjwvaHRtbD4=
+
+--===============2935762344425706940==--
