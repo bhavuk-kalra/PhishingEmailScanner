@@ -1,0 +1,9 @@
+.git
+.env
+*.json
+verdicts.jsonl
+secrets/
+tests/
+__pycache__/
+.venv/
+venv/
